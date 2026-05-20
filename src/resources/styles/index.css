@@ -135,12 +135,13 @@ header {
 }
 
 @media (min-width: 1280px) {
-  body {
-    height: unset;
-  }
-
   header {
-    margin-bottom: 25px;
+    height: 20vh;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 
   .card {
@@ -148,7 +149,7 @@ header {
   }
 
   .card-list {
-    height: 700px;
+    height: 78vh;
     display: grid;
     grid-template-columns: repeat(10, 1fr);
     grid-template-rows: repeat(10, 1fr);
@@ -240,14 +241,6 @@ header {
 }
 
 @media (min-width: 1440px) {
-  header {
-    margin-bottom: 40px;
-  }
-
-  h1 {
-    margin-bottom: 10px;
-  }
-
   .card.image img {
     height: 90%;
   }
