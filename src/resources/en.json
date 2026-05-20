@@ -30,7 +30,7 @@
         },
         "tournament-manager": {
           "action": "Visit",
-          "text": "The **[Tournament-Manager](https://macdrien.github.io/tournament-manager-frontend)** is a Proof Of Concept that I developed as a personal exercise. The goal is to generate a match tree for tournaments. I completed this project by adding a tournament creation form, defining the number of teams and players, and organizing matches randomly. The tournament display allows you to see the current match and present the winner(s). I also used these pages to test a display system with a choice of light and dark themes. I consider its first version finished, but I keep this project aside to add features, with data persistence at the top of the list.",
+          "text": "The **[Tournament-Manager](https://macdrien.github.io/tournament-manager)** is a Proof Of Concept that I developed as a personal exercise. The goal is to generate a match tree for tournaments. I completed this project by adding a tournament creation form, defining the number of teams and players, and organizing matches randomly. The tournament display allows you to see the current match and present the winner(s). I also used these pages to test a display system with a choice of light and dark themes. I consider its first version finished, but I keep this project aside to add features, with data persistence at the top of the list.",
           "title": "Tournament Manager"
         }
       },
